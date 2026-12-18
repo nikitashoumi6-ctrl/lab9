@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.canvas.Canvas?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+            fx:controller="ru.lab10.figures.FiguresController"
+            minWidth="450" minHeight="350">
+    <top>
+        <HBox spacing="8">
+            <padding>
+                <Insets top="8" right="8" bottom="8" left="8"/>
+            </padding>
+            <Button text="Круг"      onAction="#onAddCircle"/>
+            <Button text="Прямоугольник" onAction="#onAddRectangle"/>
+            <Button text="Треугольник"   onAction="#onAddTriangle"/>
+            <Button text="Очистить"      onAction="#onClear"/>
+        </HBox>
+    </top>
+    <center>
+        <StackPane fx:id="canvasPane">
+            <Canvas fx:id="canvas" width="600" height="400"/>
+        </StackPane>
+    </center>
+</BorderPane>
